@@ -7,7 +7,8 @@ A continuación, te dejamos esta guía para que puedas implementar de manera exi
 ## Configuraciones previas:
 Una vez que tenga levantado su instancia de Odoo en la versión 15 realice los siguientes pasos:
 * Descargue los módulos respectivos desde la cuenta de GitHub de nuestra comunidad en el siguiente link: https://github.com/renbenj9/l10n-ecuador
-* Instale con pip3 las dependencias externas que permitirán que los módulos se instalen correctamente en Odoo, los mismo se encuentran en la raíz del proyecto en el archivo requirements.txt `# pip3 install -r requirements.txt`<br>
+* Instale con pip3 las dependencias externas que permitirán que los módulos se instalen correctamente en Odoo, los mismo se encuentran en la raíz del proyecto en el archivo requirements.txt<br>
+`# pip3 install -r requirements.txt`<br>
 _Nota: En caso tengas problemas con la librería cryptography te recomendamos reiniciar el servicio de Odoo._
 * Luego de instalar las dependencias externas, procede a instalar de forma normal la Localización Ecuatoriana, las mismas aparecerán luego de actualizar la lista de aplicaciones opción que se habilita una vez actives el Modo Debug en los ajustes del sistema. No olvides quitar el filtro de Aplicaciones en el cuadro de búsqueda predeterminada del Módulo de Aplicaciones.<br>
 ![Imagen0](https://user-images.githubusercontent.com/120389406/207710345-868a634d-0f23-4c7e-b11f-bad8f0900fc9.png)
