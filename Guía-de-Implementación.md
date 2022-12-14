@@ -1,5 +1,5 @@
-# GUÍA DE IMPLEMENTACIÓN
-## LOCALIZACIÓN ECUATORIANA ODOO 15/16
+## Introducción
+GUÍA DE IMPLEMENTACIÓN - LOCALIZACIÓN ECUATORIANA ODOO 15/16
 La finalidad de este proyecto es crear módulos necesarios para que trabajen con la localización ecuatoriana en Odoo V15, que permita emitir documentos electrónicos para ser validados por el SRI y liberarlos en el repositorio de la OCA, estos módulos seguirán la Lógica de Odoo y los estándares de la OCA.
 Esta Localización es el resultado de la iniciativa desinteresada de un grupo de personas entusiastas por el Software Libre y en especial del ERP Odoo 15 en su versión Community.<br>
 Te invitamos a colaborar de las diferentes formas en que te sea posible: Desarrollador, Funcional, Test. Todos los aportes a este proyecto son bienvenidos.<br>
